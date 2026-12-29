@@ -1,106 +1,117 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Maple Street Diner | Breakfast, lunch and pie in Pine Hollow</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>Maple Street Diner, Pine Hollow, Montana</title>
+<link href="https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,400;0,600;0,900;1,400;1,600&family=Courier+Prime:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--cream:#f8f3ea;--ink:#1d1a16;--muted:#6b645a;--green:#17332a;--red:#a8361f;--gold:#e9b860;--line:#e6ddcd}
-*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:80px}
-body{font:400 17px/1.65 Inter,system-ui,sans-serif;background:var(--cream);color:var(--ink);-webkit-font-smoothing:antialiased}
-h1,h2,h3,.logo,.price{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.1}
-img{display:block;width:100%;height:100%;object-fit:cover}a{color:inherit;text-decoration:none}
-.wrap{max-width:1160px;margin:0 auto;padding:0 28px}
-.btn{display:inline-block;border:0;cursor:pointer;font:600 15px/1 Inter,sans-serif;padding:16px 26px;border-radius:4px;background:var(--red);color:#fff;transition:transform .2s,filter .2s}
-.btn:hover{transform:translateY(-2px);filter:brightness(1.1)}.btn.gold{background:var(--gold);color:var(--ink)}.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6)}
-header{position:fixed;inset:0 0 auto 0;z-index:20;color:#fff;transition:background .25s,box-shadow .25s}
-header.solid{background:rgba(248,243,234,.96);color:var(--ink);box-shadow:0 1px 0 var(--line)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;max-width:1240px}
-.logo{font-size:25px;font-weight:600;white-space:nowrap}.logo small{display:block;font:600 10px/1 Inter;letter-spacing:.28em;text-transform:uppercase;opacity:.8;margin-top:5px}
-nav{display:flex;gap:30px;align-items:center;font-size:15px;font-weight:500}nav .btn{padding:13px 20px}
-.hero{position:relative;min-height:max(600px,92vh);display:flex;align-items:flex-end;color:#fff;overflow:hidden}
-.hero>img{position:absolute;inset:0;object-position:70% 60%;animation:z 14s ease-out both}@keyframes z{from{transform:scale(1.08)}to{transform:scale(1)}}
-.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,12,9,.8),rgba(15,12,9,.35) 55%,rgba(15,12,9,.08)),linear-gradient(0deg,rgba(15,12,9,.55),transparent 45%,rgba(15,12,9,.45))}
-.hero .wrap{position:relative;z-index:1;width:100%;padding-bottom:76px;max-width:1240px}
-.status{display:inline-flex;gap:10px;align-items:center;font-size:14px;font-weight:600;background:rgba(0,0,0,.4);padding:8px 16px;border-radius:40px;margin-bottom:22px}
-.status i{width:9px;height:9px;border-radius:9px;background:#63d488}.status.off i{background:#ff8d75}
-h1{font-size:clamp(46px,7vw,92px);letter-spacing:-.02em;max-width:720px}h1 em{color:var(--gold)}
-.hero p{font-size:19px;max-width:480px;margin:20px 0 30px;color:rgba(255,255,255,.9)}
-.row{display:flex;gap:12px;flex-wrap:wrap}
-.strip{background:var(--green);color:var(--cream)}.strip .wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;padding-top:26px;padding-bottom:26px}
-.strip b{display:block;font:500 22px/1.3 Fraunces}.strip span{font-size:14px;opacity:.75}
-section{padding:104px 0}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.24em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
-h2{font-size:clamp(34px,4.4vw,54px);letter-spacing:-.015em}
-.fav{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:44px}
-.card{background:#fff;border-radius:6px;overflow:hidden;box-shadow:0 1px 2px rgba(40,25,10,.06),0 14px 34px -20px rgba(40,25,10,.3);transition:transform .25s}.card:hover{transform:translateY(-6px)}
-.card .ph{aspect-ratio:4/3;overflow:hidden}.card .tx{padding:22px 24px 26px}.card h3{font-size:24px;display:flex;justify-content:space-between;gap:12px}.card p{color:var(--muted);font-size:15px;margin-top:8px}.price{color:var(--red);white-space:nowrap}
-.menu{background:#fff}.tabs{display:flex;gap:8px;margin:34px 0 30px;flex-wrap:wrap}
-.tabs button{font:600 15px Inter;padding:12px 22px;border-radius:40px;border:1px solid var(--line);background:transparent;cursor:pointer}.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
-.list{display:grid;grid-template-columns:1fr 1fr;column-gap:64px}.list[hidden]{display:none}
-.item{padding:19px 0;border-bottom:1px solid var(--line)}.item div{display:flex;align-items:baseline;gap:10px}.item h3{font-size:21px}.item div i{flex:1;border-bottom:2px dotted #d8cdb8}.item .price{font-size:20px}.item p{color:var(--muted);font-size:15px}
-.split{display:grid;grid-template-columns:1.1fr 1fr;gap:70px;align-items:center}.split .ph{aspect-ratio:3/2;border-radius:6px;overflow:hidden}.split p{margin-top:18px;color:var(--muted)}
-.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-auto-rows:250px;gap:10px;padding:0 10px}
-.gallery button{border:0;padding:0;cursor:zoom-in;overflow:hidden;background:#ddd}.gallery button:first-child{grid-row:span 2}.gallery img{transition:transform .5s}.gallery button:hover img{transform:scale(1.05)}
-dialog{border:0;background:transparent;max-width:min(1000px,94vw);margin:auto;cursor:zoom-out}dialog::backdrop{background:rgba(10,8,6,.9)}dialog img{max-height:86vh;width:auto;max-width:100%}
-.order{background:var(--green);color:var(--cream)}.order .eyebrow{color:var(--gold)}.order .split{grid-template-columns:1fr 1fr;align-items:start}.order p{color:rgba(248,243,234,.8)}
-form{background:var(--cream);color:var(--ink);padding:32px;border-radius:8px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
-label{font-size:13px;font-weight:600;display:grid;gap:6px}label.full,form .btn,form output{grid-column:1/-1}
-input,select{font:400 16px Inter;padding:13px;border:1px solid #d6ccb8;border-radius:4px;background:#fff;width:100%;color:var(--ink)}
-output{font-weight:600;color:var(--green);text-align:center}
-.visit{display:grid;grid-template-columns:1fr 1.1fr;gap:70px}
-table{width:100%;border-collapse:collapse;margin-top:26px}td{padding:11px 0;border-bottom:1px solid var(--line)}td+td{text-align:right}tr.today{font-weight:700}
-.visit .ph{border-radius:6px;overflow:hidden;min-height:420px}
-footer{background:var(--ink);color:#c9c1b4;padding:52px 0 110px;font-size:14px;text-align:center}footer .logo{color:#fff;margin-bottom:16px}
+:root{--paper:#eee4cd;--card:#f6efdc;--ink:#261c16;--red:#b3301a;--green:#22423a;--mustard:#d99a25}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+html,body{overflow-x:clip}body{background:var(--paper);color:var(--ink);font:400 18px/1.6 Besley,Georgia,serif;overflow-x:hidden}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.22;mix-blend-mode:multiply;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .36 0 0 0 0 .25 0 0 0 .7 0'/%3E%3C/filter%3E%3Crect width='240' height='240' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit}img{display:block;max-width:100%}
+.t{font:400 14px/1.45 'Courier Prime',monospace;letter-spacing:.02em}
+h2{font-weight:900;font-size:clamp(40px,6vw,84px);line-height:.95;letter-spacing:-.025em}
+.sheet{max-width:1200px;margin:0 auto;padding:0 30px}
+.top{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;align-items:center;padding:14px 0;border-bottom:3px double var(--ink)}
+.top nav{display:flex;gap:22px}.top nav a{text-underline-offset:5px}.top .r{text-align:right}
+.top b{color:var(--red)}
+.mast{display:grid;grid-template-columns:7fr 5fr;gap:52px;padding:46px 0 60px;align-items:start}
+.logo{width:98%;transform:rotate(-1.2deg);margin:0 0 34px}
+.say{display:grid;grid-template-columns:1fr 250px;gap:34px}
+.say p.lead{font-size:21px;line-height:1.55}
+.lead:first-letter{float:left;font-weight:900;font-size:80px;line-height:.82;padding:6px 10px 0 0;color:var(--red)}
+.slip{background:var(--card);border:1px solid var(--ink);box-shadow:6px 6px 0 var(--ink);padding:16px 18px;transform:rotate(1.6deg);align-self:start}
+.slip h3{font:700 13px 'Courier Prime';text-transform:uppercase;border-bottom:1px dashed var(--ink);padding-bottom:6px;margin-bottom:8px}
+.slip div{display:flex;justify-content:space-between;gap:8px}
+.callline{margin-top:30px;font-size:19px}.callline a{display:block;font:900 clamp(30px,3.3vw,40px)/1.2 Besley;white-space:nowrap;color:var(--red);text-decoration:none;letter-spacing:-.02em}
+.snap{background:#fbf8ef;padding:12px 12px 8px;box-shadow:0 2px 3px rgba(40,25,10,.25),0 22px 40px -22px rgba(40,25,10,.6);position:relative}
+.snap figcaption{padding:8px 4px 0}
+.snap.a{transform:rotate(1.8deg)}.snap.a:before{content:"";position:absolute;width:130px;height:34px;left:calc(50% - 65px);top:-16px;background:rgba(214,196,140,.72);transform:rotate(-4deg)}
+.snap.a img{aspect-ratio:4/5.2;object-fit:cover;width:100%}
+.seal{position:absolute;left:-66px;bottom:54px;width:148px;height:148px;transform:rotate(-12deg)}
+.tick{background:var(--red);color:var(--paper);overflow:hidden;white-space:nowrap;border-block:4px solid var(--ink);padding:9px 0;font:900 26px/1.3 Besley;text-transform:uppercase}
+.tick span{display:inline-block;animation:m 30s linear infinite}@keyframes m{to{transform:translateX(-50%)}}
+.tick i{font-style:normal;color:#f3c766;padding:0 22px}
+.menu{padding:90px 0 70px}
+.mh{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:30px}.mh p{max-width:330px}
+.board{background:var(--card);border:2px solid var(--ink);outline:2px solid var(--ink);outline-offset:6px;display:grid;grid-template-columns:1.15fr 1fr .95fr}
+.col{padding:26px 28px 30px}.col+.col{border-left:1px solid var(--ink)}
+.col h3{font:italic 600 34px/1 Besley;color:var(--red);text-align:center;margin-bottom:6px}
+.col>.t{text-align:center;margin-bottom:18px}
+.i{margin:0 0 15px;position:relative}.i div{display:flex;align-items:baseline;gap:6px;font-weight:600}.i s{flex:1;border-bottom:2px dotted rgba(38,28,22,.45);text-decoration:none}
+.i p{font:italic 400 15px/1.4 Besley;opacity:.8}
+.eng{margin:14px auto 0;width:74%}
+.i.pick{margin-top:26px}.circ{position:absolute;left:-20px;top:-12px;width:calc(100% + 36px);height:52px;overflow:visible}
+.note{position:absolute;right:-6px;top:-25px;color:var(--red);font:italic 700 14px 'Courier Prime';transform:rotate(-4deg)}
+.pies{background:var(--green);color:var(--paper);border-block:4px solid var(--ink);padding:84px 0;position:relative}
+.pg{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+.pies h2{color:#f3c766}.pies ul{list-style:none;margin-top:28px}
+.pies li{display:grid;grid-template-columns:110px 1fr auto;gap:14px;padding:13px 0;border-bottom:1px solid rgba(238,228,205,.35);align-items:baseline}
+.pies li b{font-size:24px}.pies li.out b{text-decoration:line-through;text-decoration-color:#ff7b61;text-decoration-thickness:3px;opacity:.6}
+form{background:#dbe5cc;color:var(--ink);padding:22px 26px 26px;transform:rotate(1.2deg);box-shadow:10px 12px 0 rgba(0,0,0,.3);background-image:repeating-linear-gradient(transparent 0 35px,rgba(34,66,58,.22) 35px 36px)}
+form h3{font:900 26px Besley;color:var(--red);text-align:center;letter-spacing:.06em;text-transform:uppercase;border-bottom:3px double var(--red);padding-bottom:6px}
+label{display:grid;grid-template-columns:100px 1fr;align-items:end;margin-top:14px;font:700 14px 'Courier Prime';text-transform:uppercase}
+input,select{border:0;border-bottom:2px solid var(--ink);background:transparent;font:400 18px 'Courier Prime';padding:4px 2px;width:100%;border-radius:0;color:var(--ink)}
+button{width:100%;margin-top:22px;border:2px solid var(--ink);background:var(--red);color:#fff6e0;font:900 20px Besley;padding:14px;cursor:pointer;box-shadow:4px 4px 0 var(--ink)}button:active{transform:translate(3px,3px);box-shadow:1px 1px 0 var(--ink)}
+output{display:block;margin-top:14px;font:700 15px 'Courier Prime'}
+.story{display:grid;grid-template-columns:5fr 6fr;gap:80px;padding:100px 30px;align-items:center}
+.story .snap{transform:rotate(-2.2deg)}.story .pot{width:150px;float:right;margin:0 0 10px 24px}
+.story h2{font-size:clamp(34px,4.6vw,62px);margin-bottom:24px}.story p+p{margin-top:16px}
+.wide{position:relative;border-block:4px solid var(--ink)}.wide img{width:100%;height:520px;object-fit:cover;object-position:50% 62%}
+.wide div{position:absolute;left:max(24px,calc(50% - 570px));top:28px;background:var(--card);border:2px solid var(--ink);padding:14px 20px;box-shadow:6px 6px 0 var(--ink)}
+.visit{display:grid;grid-template-columns:1fr 1.25fr;gap:60px;padding:96px 30px}
+.hours{width:100%;border-collapse:collapse;margin:26px 0;font:400 17px 'Courier Prime'}.hours td{padding:9px 0;border-bottom:1px dashed var(--ink)}.hours td+td{text-align:right}
+.map{background:var(--card);border:2px solid var(--ink);padding:14px;align-self:start}
+footer{border-top:3px double var(--ink);padding:44px 0 90px;text-align:center}footer img{width:min(520px,80%);margin:0 auto 26px}
 .bar{display:none}
 @media(max-width:860px){
-nav a:not(.btn){display:none}.num{display:none}.logo{font-size:21px}.wrap{padding:0 20px}section{padding:68px 0}
-.hero{min-height:88vh}.hero>img{object-position:72% 50%}.hero:after{background:linear-gradient(0deg,rgba(15,12,9,.88),rgba(15,12,9,.35) 65%,rgba(15,12,9,.45))}.hero .wrap{padding-bottom:44px}
-.strip .wrap{grid-template-columns:1fr;text-align:center}.fav,.list,.split,.order .split,.visit{grid-template-columns:1fr;gap:28px}.list{gap:0}
-.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:150px}.gallery button:first-child{grid-column:span 2;grid-row:span 1}
-form{grid-template-columns:1fr;padding:22px}.visit .ph{min-height:260px}
-.bar{display:grid;grid-template-columns:repeat(3,1fr);position:fixed;inset:auto 0 0 0;z-index:30;background:#fff;box-shadow:0 -6px 20px rgba(0,0,0,.14);text-align:center;font-weight:700;font-size:15px}.bar a{padding:18px 0}.bar a:first-child{background:var(--red);color:#fff}}
+.sheet{padding:0 18px}.top{grid-template-columns:1fr;text-align:center;gap:4px}.top nav{justify-content:center;order:3}.top .r{display:none}
+.mast,.say,.pg,.story,.visit{grid-template-columns:1fr}.mast{gap:44px;padding:28px 0 56px}.say{gap:28px}.slip{margin:0 6px}
+.seal{left:auto;right:-4px;bottom:30px;width:112px;height:112px}.board{grid-template-columns:1fr}.col+.col{border-left:0;border-top:1px solid var(--ink)}
+.mh{display:block}.mh p{margin-top:14px}.menu{padding:64px 0}.pies li{grid-template-columns:1fr auto}.pies li span.t{grid-column:1/-1;order:-1}
+.story,.visit{padding:64px 22px;gap:44px}.wide img{height:420px}.wide div{left:16px;right:16px}
+.bar{display:grid;grid-template-columns:1.3fr 1fr 1fr;position:fixed;bottom:0;left:0;right:0;z-index:40;border-top:3px solid var(--ink);background:var(--card);text-align:center;font-weight:900}.bar a{padding:15px 0;text-decoration:none}.bar a+a{border-left:1px solid var(--ink)}.bar a:first-child{background:var(--red);color:#fff6e0}}
 </style></head><body>
-<header><div class="wrap"><a class="logo" href="#top">Maple Street Diner<small>Pine Hollow, Montana</small></a>
-<nav><a href="#menu">Menu</a><a href="#pies">Order a pie</a><a href="#visit">Hours and directions</a><a class="btn" href="tel:+14065550142">Call<span class="num"> (406) 555-0142</span></a></nav></div></header>
-<div class="hero" id="top"><img src="img/hero.jpg" alt="Pancakes, eggs, bacon and coffee by a sunny window"><div class="wrap">
-<div class="status"><i></i><span id="status">Open daily, 6 am to 8 pm</span></div>
-<h1>Breakfast all day.<br><em>Pie till close.</em></h1>
-<p>Cooked to order on Maple Street, with coffee that stays full.</p>
-<div class="row"><a class="btn gold" href="#menu">See the menu</a><a class="btn ghost" href="#pies">Order a pie for pickup</a></div></div></div>
-<div class="strip"><div class="wrap"><div><b>Open every day</b><span>6 in the morning to 8 at night</span></div><div><b>12 Maple Street</b><span>Pine Hollow, Montana</span></div><div><b>(406) 555-0142</b><span>Call ahead for takeout</span></div></div></div>
-<section><div class="wrap"><div class="eyebrow">House favorites</div><h2>What folks come in for</h2><div class="fav">
-<article class="card"><div class="ph"><img src="img/friedsteak.jpg" alt="Chicken fried steak with gravy, eggs and hash browns" loading="lazy"></div><div class="tx"><h3>Chicken fried steak <span class="price">$13.95</span></h3><p>Peppered cream gravy, two eggs, crisp hash browns.</p></div></article>
-<article class="card"><div class="ph"><img src="img/burger.jpg" alt="Cheeseburger and crinkle fries in a red basket" loading="lazy"></div><div class="tx"><h3>Maple burger <span class="price">$11.50</span></h3><p>Cheddar, pickles and a soft toasted bun, with crinkle fries.</p></div></article>
-<article class="card"><div class="ph"><img src="img/pie.jpg" alt="Slice of cherry lattice pie with coffee" loading="lazy"></div><div class="tx"><h3>Cherry pie <span class="price">$4.95</span></h3><p>Lattice crust, baked each morning. Best with coffee.</p></div></article>
-</div></div></section>
-<section class="menu" id="menu"><div class="wrap"><div class="eyebrow">The menu</div><h2>Big plates, fair prices</h2>
-<div class="tabs" role="tablist"><button role="tab" aria-selected="true" data-t="b">Breakfast</button><button role="tab" aria-selected="false" data-t="l">Lunch and supper</button><button role="tab" aria-selected="false" data-t="p">Pie and coffee</button></div>
-<div class="list" id="b"></div><div class="list" id="l" hidden></div><div class="list" id="p" hidden></div></div></section>
-<section><div class="wrap split"><div class="ph"><img src="img/hands.jpg" alt="Rolling pie dough by hand" loading="lazy"></div><div><div class="eyebrow">From our kitchen</div><h2>Rolled by hand before the doors open</h2><p>Crust made from scratch, gravy from the pan and pancakes off a hot griddle. Pull up a stool at the counter or slide into a booth. Nobody will rush you.</p></div></div></section>
-<div class="gallery">
-<button aria-label="Enlarge photo of the dining room"><img src="img/interior.jpg" alt="Diner counter with red stools and booths" loading="lazy"></button>
-<button aria-label="Enlarge photo of blueberry pancakes"><img src="img/pancakes.jpg" alt="Blueberry pancakes with syrup" loading="lazy"></button>
-<button aria-label="Enlarge photo of coffee"><img src="img/coffee.jpg" alt="Fresh coffee being poured" loading="lazy"></button>
-<button aria-label="Enlarge photo of the storefront"><img src="img/front.jpg" alt="The diner at golden hour" loading="lazy"></button>
-<button aria-label="Enlarge photo of a milkshake"><img src="img/shake.jpg" alt="Strawberry milkshake" loading="lazy"></button></div>
-<dialog><img alt=""></dialog>
-<section class="order" id="pies" style="margin-top:104px"><div class="wrap split"><div><div class="eyebrow">Whole pies</div><h2>Take one home</h2><p style="margin-top:18px">Pick your pie and a day. We'll have it boxed and waiting at the counter. Pay when you pick it up.</p></div>
-<form><label class="full">Pie<select required><option>Cherry lattice, $18</option><option>Apple crumb, $18</option><option>Lemon meringue, $19</option><option>Chocolate cream, $19</option></select></label>
-<label>Pickup day<input type="date" required></label><label>Pickup time<select><option>11 am</option><option>1 pm</option><option>3 pm</option><option>5 pm</option><option>7 pm</option></select></label>
-<label>Your name<input autocomplete="name" required></label><label>Phone<input type="tel" autocomplete="tel" required></label>
-<button class="btn" type="submit">Reserve my pie</button><output></output></form></div></section>
-<section id="visit"><div class="wrap visit"><div><div class="eyebrow">Come on in</div><h2>Hours and directions</h2><p style="margin-top:18px">12 Maple Street, Pine Hollow, Montana</p>
-<table></table><div class="row" style="margin-top:28px"><a class="btn" href="tel:+14065550142">Call (406) 555-0142</a></div></div><div class="ph"><img src="img/front.jpg" alt="Front of Maple Street Diner at golden hour" loading="lazy"></div></div></section>
-<footer><div class="wrap"><div class="logo">Maple Street Diner</div><p>Sample website designed by Bryce Hamlet. Maple Street Diner is a made-up business.<br>Prices and ordering are examples, and the photos are computer-generated illustrations.</p></div></footer>
-<div class="bar"><a href="tel:+14065550142">Call</a><a href="#menu">Menu</a><a href="#visit">Directions</a></div>
+<div class="sheet">
+<div class="top"><div class="t">12 Maple Street, Pine Hollow, Mont.</div><nav class="t"><a href="#eat">Menu</a><a href="#pie">Pie board</a><a href="#find">Find us</a></nav><div class="t r" id="now">Open daily 6 to 8</div></div>
+<header class="mast"><div>
+<h1><img class="logo" src="img/logo.png" alt="Maple Street Diner"></h1>
+<div class="say"><div><p class="lead">We unlock the door at six, about when the feed trucks start rolling down Maple. Sit anywhere. The coffee will find you, and the hash browns come crisp unless you say otherwise.</p>
+<p class="callline">Want it to go? Call the counter.<a href="tel:+14065550142">(406) 555-0142</a></p></div>
+<aside class="slip t"><h3>Plate of the day</h3><div><span>Mon</span><span>meatloaf</span></div><div><span>Tue</span><span>hot turkey</span></div><div><span>Wed</span><span>pot roast</span></div><div><span>Thu</span><span>chili + roll</span></div><div><span>Fri</span><span>fried trout</span></div><div><span>Sat</span><span>prime dip</span></div><div><span>Sun</span><span>fried chicken</span></div></aside></div></div>
+<figure class="snap a"><img src="img/counter.jpg" alt="A regular at the counter on a red stool"><figcaption class="t">Stool three. Taken, most mornings.</figcaption>
+<svg class="seal" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#d99a25" stroke="#261c16" stroke-width="3"/><circle cx="100" cy="100" r="62" fill="none" stroke="#261c16" stroke-width="2"/><path id="c" d="M100 100m-78 0a78 78 0 1 1 156 0a78 78 0 1 1-156 0" fill="none"/><text font-family="Courier Prime,monospace" font-weight="700" font-size="18" fill="#261c16"><textPath href="#c" textLength="482">PIE BAKED HERE &#9733; EVERY MORNING &#9733; </textPath></text><text x="100" y="96" text-anchor="middle" font-family="Besley,serif" font-weight="900" font-size="34" fill="#261c16">4 A.M.</text><text x="100" y="124" text-anchor="middle" font-family="Besley,serif" font-style="italic" font-size="19" fill="#261c16">sharp-ish</text></svg></figure>
+</header></div>
+<div class="tick"><span id="tk"></span></div>
+<main>
+<section class="menu sheet" id="eat"><div class="mh"><h2>What&rsquo;s<br>cooking</h2><p class="t">Breakfast runs all day. Substitutions are fine. Arguing about ketchup on eggs is also fine.</p></div>
+<div class="board">
+<div class="col"><h3>Mornings</h3><div class="t">served till we lock up</div><div id="m1"></div><img class="eng" src="img/skillet.png" alt=""></div>
+<div class="col"><h3>Dinner bell</h3><div class="t">from 11</div><div id="m2"></div></div>
+<div class="col"><h3>Sweet &amp; hot</h3><div class="t">save room</div><div id="m3"></div><img class="eng" src="img/pie.png" alt=""></div>
+</div></section>
+<section class="pies" id="pie"><div class="sheet pg"><div><h2>The pie<br>board</h2>
+<ul><li><span class="t">most days</span><b>Sour cherry</b><span>$18</span></li><li><span class="t">most days</span><b>Dutch apple</b><span>$18</span></li><li><span class="t">Fri + Sat</span><b>Huckleberry</b><span>$24</span></li><li><span class="t">weekends</span><b>Lemon meringue</b><span>$19</span></li><li class="out"><span class="t">gone till July</span><b>Strawberry rhubarb</b><span>$19</span></li></ul></div>
+<form><h3>Hold me a pie</h3><label>Pie<select><option>Sour cherry</option><option>Dutch apple</option><option>Huckleberry (Fri, Sat)</option><option>Lemon meringue (weekends)</option></select></label><label>Day<input type="date" required></label><label>Name<input required autocomplete="name"></label><label>Phone<input required type="tel" autocomplete="tel"></label><button>Put my name on it</button><output></output></form></div></section>
+<section class="story sheet"><figure class="snap"><img src="img/plate.jpg" alt="Chicken fried steak and eggs on a counter table"><figcaption class="t">The chicken fried steak, before anyone got to it.</figcaption></figure>
+<div><img class="pot" src="img/pot.png" alt=""><h2>Nothing here is fancy. That took some work.</h2><p>The gravy starts in the same skillet as the sausage. The crust is lard and butter, rolled on a board that has a dip worn in the middle. The potatoes get grated every morning, not poured out of a bag.</p><p>If you only come once, get the steak and a slice of cherry. If you come twice, we will probably remember how you take your coffee.</p></div></section>
+<div class="wide"><img src="img/front.jpg" alt="The diner's brick front with pickups parked outside"><div class="t">Look for the brick front and the muddy trucks.</div></div>
+<section class="visit sheet" id="find"><div><h2>Come<br>find us</h2><table class="hours"></table><p class="callline">Questions, takeout, lost gloves:<a href="tel:+14065550142">(406) 555-0142</a></p></div>
+<div class="map"><svg viewBox="0 0 600 440" font-family="Courier Prime,monospace" font-size="16" fill="#261c16" role="img" aria-label="Hand drawn map to the diner">
+<g fill="none" stroke="#261c16" stroke-width="3" stroke-linecap="round"><path d="M14 188C150 180 340 196 586 184M14 232C180 226 390 240 586 228M236 14c6 90-4 120 0 170M282 14c4 70-2 130 2 172M238 233c-4 80 8 130 2 194M284 234c6 60-4 140 2 192"/><path d="M14 372c60-30 100 20 160-4s90 16 60 40" stroke="#22423a" stroke-dasharray="3 9"/></g>
+<text x="330" y="216" letter-spacing="6">MAIN ST.</text><text transform="translate(266 420) rotate(-90)" letter-spacing="5">MAPLE ST.</text>
+<g transform="translate(306 252)"><rect width="96" height="62" fill="#b3301a" stroke="#261c16" stroke-width="3"/><path d="M-6 0L48-30l54 30z" fill="#eee4cd" stroke="#261c16" stroke-width="3"/><rect x="38" y="30" width="22" height="32" fill="#eee4cd"/></g>
+<text x="306" y="342" font-weight="700" font-size="20">Us, No. 12</text><path d="M462 316c-6-30-26-34-48-34m0 0l14-10m-14 10l14 11" fill="none" stroke="#b3301a" stroke-width="3"/><text x="424" y="372" fill="#b3301a" font-style="italic">park out front</text>
+<g fill="none" stroke="#261c16" stroke-width="3"><rect x="60" y="112" width="112" height="56"/><path d="M60 112l56-28 56 28"/><ellipse cx="452" cy="80" rx="46" ry="28"/><path d="M422 101l-14 68M482 101l14 68M452 108v60"/></g>
+<text x="66" y="262">feed store</text><text x="410" y="40">water tower</text><text x="30" y="414" fill="#22423a">creek</text></svg></div></section>
+</main>
+<footer class="sheet"><img src="img/logo.png" alt=""><p class="t">A sample website designed by Bryce Hamlet. Maple Street Diner is a made-up business.<br>Prices, specials and ordering are examples. Pictures are computer-generated.</p></footer>
+<nav class="bar"><a href="tel:+14065550142">Call</a><a href="#eat">Menu</a><a href="#find">Find us</a></nav>
 <script>
-const M={"b":[["Chicken fried steak and eggs","13.95","Cream gravy, hash browns and toast."],["Buttermilk pancakes","8.50","Three to a stack, warm syrup."],["Blueberry pancakes","9.75","Plenty of berries, whipped butter."],["Two egg breakfast","8.95","Bacon or sausage, hash browns, toast."],["Denver omelet","11.25","Ham, peppers, onion and cheddar."],["Biscuits and gravy","7.95","Sausage gravy over split biscuits."]],"l":[["Maple burger","11.50","Cheddar, pickles, crinkle fries."],["Patty melt","11.25","Grilled rye, onions and Swiss."],["Club sandwich","10.95","Turkey, bacon, tomato, triple decker."],["Hot turkey plate","12.50","Mashed potatoes and brown gravy."],["Meatloaf supper","13.25","Green beans and a dinner roll."],["Soup of the day","5.50","Ask your server what's on."]],"p":[["Cherry lattice pie","4.95","Baked each morning."],["Apple crumb pie","4.95","Add a scoop for $1.50."],["Lemon meringue","5.25","Tall and toasted."],["Chocolate cream","5.25","Fresh whipped cream."],["Fresh coffee","2.50","Free refills."],["Milkshake","6.25","Vanilla, chocolate or strawberry."]]};
-for(const k in M)document.getElementById(k).innerHTML=M[k].map(([n,p,d])=>`<div class="item"><div><h3>${n}</h3><i></i><span class="price">$${p}</span></div><p>${d}</p></div>`).join('');
-document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-t]').forEach(x=>{x.setAttribute('aria-selected',x===b);document.getElementById(x.dataset.t).hidden=x!==b})});
-const h=document.querySelector('header'),s=()=>h.classList.toggle('solid',scrollY>40);addEventListener('scroll',s);s();
-const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Denver'})),hr=now.getHours(),open=hr>=6&&hr<20;
-document.getElementById('status').textContent=open?'Open now until 8 pm':(hr<6?'Closed now. Opens today at 6 am':'Closed now. Opens tomorrow at 6 am');
-document.querySelector('.status').classList.toggle('off',!open);
-document.querySelector('table').innerHTML=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'].map((d,i)=>`<tr class="${i===now.getDay()?'today':''}"><td>${d}</td><td>6 am to 8 pm</td></tr>`).join('');
-const dlg=document.querySelector('dialog');document.querySelectorAll('.gallery button').forEach(b=>b.onclick=()=>{const i=b.querySelector('img');dlg.firstElementChild.src=i.src;dlg.firstElementChild.alt=i.alt;dlg.showModal()});dlg.onclick=()=>dlg.close();
-const f=document.querySelector('form'),dt=f.querySelector('[type=date]');dt.min=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
-f.onsubmit=e=>{e.preventDefault();f.querySelector('output').textContent='This is a sample site, so nothing was sent. On your real site, this order would come straight to you.';};
+const M={m1:[["Two eggs, any way","8.95","hash browns, toast, bacon or sausage"],["Chicken fried steak","13.95","pepper gravy, two eggs"],["Buttermilk stack","8.50","three, and they hang off the plate"],["Denver omelet","11.25","ham, peppers, onion, cheddar"],["Biscuits & gravy","7.95","half order 5.25"]],m2:[["Maple burger","11.50","cheddar, pickles, crinkle fries"],["Patty melt","11.25","rye, griddled onions, Swiss"],["Hot turkey plate","12.50","mashers under, gravy over"],["The club","10.95","stacked three high"],["Meatloaf supper","13.25","green beans, dinner roll"],["Soup, cup or bowl","4 / 5.50","ask, it changes"]],m3:[["Slice of pie","4.95","scoop of vanilla 1.50"],["Cinnamon roll","4.25","till they run out"],["Malt or shake","6.25","you get the tin too"],["Coffee","1.75","refills, always"]]};
+for(const k in M)document.getElementById(k).innerHTML=M[k].map(([n,p,d])=>`<div class="i"><div><span>${n}</span><s></s><span>${p}</span></div><p>${d}</p></div>`).join('');
+document.querySelectorAll('#m1 .i')[1].classList.add('pick');document.querySelectorAll('#m1 .i')[1].insertAdjacentHTML('beforeend','<svg class="circ" viewBox="0 0 300 50" preserveAspectRatio="none"><path d="M40 8C120-2 292 2 296 24S180 50 90 46 2 34 6 22 60 4 190 6" fill="none" stroke="#b3301a" stroke-width="2.5" vector-effect="non-scaling-stroke"/></svg><span class="note">get this one</span>');
+const w='Sour cherry<i>&#9733;</i>Dutch apple<i>&#9733;</i>Huckleberry Fridays<i>&#9733;</i>Bottomless coffee<i>&#9733;</i>';document.getElementById('tk').innerHTML=w.repeat(6);
+const now=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Denver'})),h=now.getHours();
+document.getElementById('now').innerHTML=h>=6&&h<20?'<b>&#9679; Open now</b>, till 8 tonight':'<b>&#9679; Closed.</b> Back at 6 a.m.';
+document.querySelector('.hours').innerHTML=[['Monday to Friday','6 am to 8 pm'],['Saturday','6 am to 8 pm'],['Sunday','6 am to 8 pm'],['Thanksgiving, Christmas','home with family']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+const f=document.querySelector('form');f.onsubmit=e=>{e.preventDefault();f.querySelector('output').textContent='Sample site: nothing was sent. On your real site this would ring through to your counter.'};
 </script></body></html>
